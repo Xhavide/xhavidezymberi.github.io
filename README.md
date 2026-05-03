@@ -5,7 +5,7 @@ This is my personal portfolio website, built to showcase my work in data analyti
 The portfolio includes projects in SQL, Excel, Tableau, and marketing analytics, with a focus on data cleaning, exploratory analysis, dashboard development, and performance reporting.
 
 
-Visit [Portfolio Website](https://xhavide.github.io/xhavidezymberi.github.io/)
+Visit my [Portfolio Website](https://xhavide.github.io/xhavidezymberi.github.io/)
 
 
 
