@@ -4,6 +4,10 @@ This is my personal portfolio website, built to showcase my work in data analyti
 
 The portfolio includes projects in SQL, Excel, Tableau, and marketing analytics, with a focus on data cleaning, exploratory analysis, dashboard development, and performance reporting.
 
+----------------
+## Live Website
+[Visit Portfolio](https://yourusername.github.io/)
+
 
 
 
